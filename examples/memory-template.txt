@@ -1,0 +1,5 @@
+TASK_TREE: full tree at ~/.hermes/config/persistent_config.json
+1>site(design done/frontend>1.2.2 blocked/api todo/deploy todo)
+2 todo rust
+status: > in_progress, done completed, todo pending
+"list task tree" or "列出任务树" -> read persistent_config.json for the full tree
